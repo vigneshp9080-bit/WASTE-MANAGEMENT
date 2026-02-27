@@ -1,0 +1,246 @@
+2026-02-27 06:48:09,853 [INFO] antivity: Database tables created/verified.
+2026-02-27 06:48:09,955 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 06:48:09,956 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 06:48:09,992 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-02-27 06:48:09,993 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-02-27 06:48:10,010 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 06:48:10,677 [INFO] antivity: Database tables created/verified.
+2026-02-27 06:48:10,785 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 06:48:10,787 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 06:48:10,807 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 06:48:10,811 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 06:52:51,746 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:51] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 06:52:51,750 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:51] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 06:52:52,034 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:52] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 06:52:52,065 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:52] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 06:52:52,344 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:52] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:52:52,355 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:52] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:52:52,386 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:52] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:52:52,655 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:52:52] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:54:27,825 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:27] "GET / HTTP/1.1" 200 -
+2026-02-27 06:54:57,766 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:57] "POST /token HTTP/1.1" 200 -
+2026-02-27 06:54:57,890 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:57] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 06:54:58,083 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:58] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 06:54:58,201 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:58] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:54:58,425 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:58] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:54:58,431 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:58] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:54:58,520 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:54:58] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:36,850 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:36] "POST /token HTTP/1.1" 200 -
+2026-02-27 06:55:37,165 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:37] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 06:55:37,425 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:37] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 06:55:37,472 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:37] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:37,758 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:37] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:37,772 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:37] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:37,801 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:37] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:51,322 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:51] "OPTIONS /api/fertilizer/market?status=available HTTP/1.1" 200 -
+2026-02-27 06:55:51,326 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:51] "OPTIONS /api/fertilizer/market?status=available HTTP/1.1" 200 -
+2026-02-27 06:55:51,602 [INFO] antivity: Database tables created/verified.
+2026-02-27 06:55:51,614 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 06:55:51,633 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Lib\\site-packages\\flask\\app.py', reloading
+2026-02-27 06:55:51,635 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Lib\\site-packages\\flask_cors\\extension.py', reloading
+2026-02-27 06:55:51,649 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\query.py', reloading
+2026-02-27 06:55:51,660 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\session.py', reloading
+2026-02-27 06:55:51,682 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:51] "[35m[1mGET /api/fertilizer/market?status=available HTTP/1.1[0m" 500 -
+2026-02-27 06:55:51,705 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:51] "[35m[1mGET /api/fertilizer/market?status=available HTTP/1.1[0m" 500 -
+2026-02-27 06:55:52,137 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 06:55:52,851 [INFO] antivity: Database tables created/verified.
+2026-02-27 06:55:52,972 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 06:55:52,972 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 06:55:52,993 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 06:55:52,996 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 06:55:53,033 [INFO] antivity: Database tables created/verified.
+2026-02-27 06:55:53,039 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 06:55:53,050 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:53] "[35m[1mGET /api/fertilizer/market?status=available HTTP/1.1[0m" 500 -
+2026-02-27 06:55:57,231 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:57] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:57,542 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:57] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:57,579 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:57] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:55:57,904 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:55:57] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:56:08,467 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:56:08] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:56:08,470 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:56:08] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:56:08,722 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:56:08] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:56:08,791 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:56:08] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 06:56:29,246 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:56:29] "OPTIONS /classify HTTP/1.1" 200 -
+2026-02-27 06:56:29,579 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:56:29] "POST /classify HTTP/1.1" 200 -
+2026-02-27 06:57:20,171 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:57:20] "OPTIONS /classify HTTP/1.1" 200 -
+2026-02-27 06:57:20,495 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:57:20] "POST /classify HTTP/1.1" 200 -
+2026-02-27 06:57:38,861 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:57:38] "OPTIONS /api/chat HTTP/1.1" 200 -
+2026-02-27 06:57:39,182 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\deprecations.py', reloading
+2026-02-27 06:57:39,190 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\loading.py', reloading
+2026-02-27 06:57:39,213 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:57:39] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2026-02-27 06:57:39,672 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 06:57:40,330 [INFO] antivity: Database tables created/verified.
+2026-02-27 06:57:40,418 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 06:57:40,418 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 06:57:40,437 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 06:57:40,440 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 06:58:13,846 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:58:13] "OPTIONS /api/chat HTTP/1.1" 200 -
+2026-02-27 06:58:14,120 [INFO] antivity: Database tables created/verified.
+2026-02-27 06:58:14,138 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 06:58:14,195 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 06:58:14] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2026-02-27 07:07:00,122 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:07:00,221 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:07:00,222 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 07:07:00,254 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-02-27 07:07:00,254 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-02-27 07:07:00,265 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 07:07:00,920 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:07:01,015 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:07:01,015 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 07:07:01,037 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 07:07:01,042 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 07:08:11,936 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:08:11] "OPTIONS /api/chat HTTP/1.1" 200 -
+2026-02-27 07:08:12,229 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:08:12,238 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:08:12,290 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:08:12] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2026-02-27 07:09:01,162 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:09:01] "GET / HTTP/1.1" 200 -
+2026-02-27 07:09:28,432 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:09:28] "GET / HTTP/1.1" 200 -
+2026-02-27 07:10:54,557 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:10:54] "GET / HTTP/1.1" 200 -
+2026-02-27 07:11:13,187 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:13] "POST /token HTTP/1.1" 200 -
+2026-02-27 07:11:13,282 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:13] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:11:13,524 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:13] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:11:13,604 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:13] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:11:13,865 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:13] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:11:13,888 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:13] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:11:13,918 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:13] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:11:24,594 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:24] "OPTIONS /api/chat HTTP/1.1" 200 -
+2026-02-27 07:11:24,926 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:11:24] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2026-02-27 07:18:42,663 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:18:42] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:18:42,664 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:18:42] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:18:42,928 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:18:42] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:18:42,975 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:18:42] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:18:48,528 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:18:48] "OPTIONS /api/chat HTTP/1.1" 200 -
+2026-02-27 07:18:48,863 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:18:48] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2026-02-27 07:18:58,350 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:18:58] "OPTIONS /api/map/nearby?lat=11.043398&lon=77.24133&radius=10 HTTP/1.1" 200 -
+2026-02-27 07:19:14,785 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:19:14] "GET /api/map/nearby?lat=11.043398&lon=77.24133&radius=10 HTTP/1.1" 200 -
+2026-02-27 07:19:30,636 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:19:30] "OPTIONS /api/map/nearby?lat=11.0959&lon=77.3674&radius=50 HTTP/1.1" 200 -
+2026-02-27 07:19:46,510 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:19:46] "GET /api/map/nearby?lat=11.0959&lon=77.3674&radius=50 HTTP/1.1" 200 -
+2026-02-27 07:20:36,060 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:20:36] "OPTIONS /api/fertilizer/market?status=available HTTP/1.1" 200 -
+2026-02-27 07:20:36,061 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:20:36] "OPTIONS /api/fertilizer/market?status=available HTTP/1.1" 200 -
+2026-02-27 07:20:36,332 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:20:36] "[35m[1mGET /api/fertilizer/market?status=available HTTP/1.1[0m" 500 -
+2026-02-27 07:20:36,387 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:20:36] "[35m[1mGET /api/fertilizer/market?status=available HTTP/1.1[0m" 500 -
+2026-02-27 07:20:36,659 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:20:36] "[35m[1mGET /api/fertilizer/market?status=available HTTP/1.1[0m" 500 -
+2026-02-27 07:21:15,800 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:15] "OPTIONS /api/fertilizer/sell HTTP/1.1" 200 -
+2026-02-27 07:21:16,134 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:16] "[35m[1mPOST /api/fertilizer/sell HTTP/1.1[0m" 500 -
+2026-02-27 07:21:18,517 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:18] "[35m[1mPOST /api/fertilizer/sell HTTP/1.1[0m" 500 -
+2026-02-27 07:21:19,325 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:19] "[35m[1mPOST /api/fertilizer/sell HTTP/1.1[0m" 500 -
+2026-02-27 07:21:19,585 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:19] "[35m[1mPOST /api/fertilizer/sell HTTP/1.1[0m" 500 -
+2026-02-27 07:21:22,756 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Scripts\\conda-script.py', reloading
+2026-02-27 07:21:23,484 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 07:21:24,354 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:21:24,458 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:21:24,458 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 07:21:24,481 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 07:21:24,485 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 07:21:47,335 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:47] "OPTIONS /api/fertilizer/market?status=sold HTTP/1.1" 200 -
+2026-02-27 07:21:47,613 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:21:47,628 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:21:47,672 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:47] "[35m[1mGET /api/fertilizer/market?status=sold HTTP/1.1[0m" 500 -
+2026-02-27 07:21:47,934 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:47] "OPTIONS /api/fertilizer/market?status=available HTTP/1.1" 200 -
+2026-02-27 07:21:48,272 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:21:48] "[35m[1mGET /api/fertilizer/market?status=available HTTP/1.1[0m" 500 -
+2026-02-27 07:22:03,635 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Scripts\\pip-script.py', reloading
+2026-02-27 07:22:03,964 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 07:22:04,739 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:22:04,840 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:22:04,841 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 07:22:04,862 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 07:22:04,866 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 07:22:14,838 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:14] "OPTIONS /api/chat/history?limit=10 HTTP/1.1" 200 -
+2026-02-27 07:22:15,114 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:22:15,127 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:22:15,187 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:15] "[35m[1mGET /api/chat/history?limit=10 HTTP/1.1[0m" 500 -
+2026-02-27 07:22:26,144 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:26] "OPTIONS /api/chat HTTP/1.1" 200 -
+2026-02-27 07:22:26,478 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:26] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2026-02-27 07:22:32,704 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:32] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:22:33,021 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:33] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:22:33,058 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:33] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:22:33,372 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:22:33] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:22:43,834 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Vicky\\anaconda3\\Lib\\urllib\\request.py', reloading
+2026-02-27 07:22:44,163 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 07:22:44,818 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:22:44,912 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:22:44,912 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 07:22:44,935 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 07:22:44,938 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 07:27:45,181 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:27:45] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:27:45,185 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:27:45] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:27:45,456 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:27:45] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:27:45,502 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:27:45] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:28:12,482 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:12] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:28:12,483 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:12] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:28:12,745 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:12] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:28:12,796 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:12] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:28:15,722 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:15] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:28:16,025 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:16] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:28:16,045 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:16] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:28:16,355 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:16] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:28:22,199 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:22] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:28:22,200 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:22] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:28:22,453 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:22] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:28:22,525 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:28:22] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:29:40,875 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:40] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:29:40,875 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:40] "OPTIONS /users/me HTTP/1.1" 200 -
+2026-02-27 07:29:41,129 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:41] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:29:41,192 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:41] "GET /users/me HTTP/1.1" 200 -
+2026-02-27 07:29:41,434 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:41] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:29:41,441 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:41] "OPTIONS /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:29:41,447 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:41] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:29:41,746 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:29:41] "GET /dashboard/stats HTTP/1.1" 200 -
+2026-02-27 07:30:04,786 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\flask\\__main__.py', reloading
+2026-02-27 07:30:04,788 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\build_meta.py', reloading
+2026-02-27 07:30:04,790 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\errors.py', reloading
+2026-02-27 07:30:04,792 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\modified.py', reloading
+2026-02-27 07:30:04,793 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\launch.py', reloading
+2026-02-27 07:30:04,794 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\monkey.py', reloading
+2026-02-27 07:30:04,795 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\msvc.py', reloading
+2026-02-27 07:30:04,796 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\namespaces.py', reloading
+2026-02-27 07:30:04,797 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\logging.py', reloading
+2026-02-27 07:30:04,798 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\unicode_utils.py', reloading
+2026-02-27 07:30:04,799 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_build_ext.py', reloading
+2026-02-27 07:30:04,800 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\__init__.py', reloading
+2026-02-27 07:30:04,800 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_dist_info.py', reloading
+2026-02-27 07:30:04,801 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_extern.py', reloading
+2026-02-27 07:30:04,806 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_egg_info.py', reloading
+2026-02-27 07:30:04,807 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_find_packages.py', reloading
+2026-02-27 07:30:04,807 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_install_scripts.py', reloading
+2026-02-27 07:30:04,808 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_logging.py', reloading
+2026-02-27 07:30:04,809 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\text.py', reloading
+2026-02-27 07:30:04,811 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\textwrap.py', reloading
+2026-02-27 07:30:04,812 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\__init__.py', reloading
+2026-02-27 07:30:04,836 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_windows_wrappers.py', reloading
+2026-02-27 07:30:04,849 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_warnings.py', reloading
+2026-02-27 07:30:04,854 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_unicode_utils.py', reloading
+2026-02-27 07:30:04,856 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_virtualenv.py', reloading
+2026-02-27 07:30:04,868 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_wheel.py', reloading
+2026-02-27 07:30:04,891 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_shutil_wrapper.py', reloading
+2026-02-27 07:30:04,936 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_setuptools.py', reloading
+2026-02-27 07:30:04,990 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_scripts.py', reloading
+2026-02-27 07:30:05,042 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_setopt.py', reloading
+2026-02-27 07:30:05,095 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_namespaces.py', reloading
+2026-02-27 07:30:05,167 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_sdist.py', reloading
+2026-02-27 07:30:05,233 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_manifest.py', reloading
+2026-02-27 07:30:05,289 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_glob.py', reloading
+2026-02-27 07:30:05,329 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_find_py_modules.py', reloading
+2026-02-27 07:30:05,351 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_distutils_adoption.py', reloading
+2026-02-27 07:30:05,359 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_editable_install.py', reloading
+2026-02-27 07:30:05,377 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\_static.py', reloading
+2026-02-27 07:30:05,417 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\tests\\test_dist.py', reloading
+2026-02-27 07:30:05,515 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\venv310\\Lib\\site-packages\\setuptools\\_vendor\\packaging\\licenses\\_spdx.py', reloading
+2026-02-27 07:30:07,071 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 07:30:08,578 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:30:08,691 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:30:08,695 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 07:30:08,726 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 07:30:08,731 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 07:46:56,392 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:46:56] "OPTIONS /classify HTTP/1.1" 200 -
+2026-02-27 07:46:56,661 [INFO] werkzeug:  * Detected change in 'd:\\PROJECT FILES\\waste management\\ecosmart\\backend\\app_lite.py', reloading
+2026-02-27 07:46:56,698 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:46:56] "POST /classify HTTP/1.1" 200 -
+2026-02-27 07:46:57,785 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-02-27 07:46:58,605 [INFO] antivity: Database tables created/verified.
+2026-02-27 07:46:58,702 [INFO] antivity: ✅ New blueprints registered: chat, map, fertilizer
+2026-02-27 07:46:58,702 [INFO] antivity: 🚀 Antivity backend starting on http://localhost:8000
+2026-02-27 07:46:58,728 [WARNING] werkzeug:  * Debugger is active!
+2026-02-27 07:46:58,733 [INFO] werkzeug:  * Debugger PIN: 136-936-525
+2026-02-27 07:47:23,797 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:47:23] "OPTIONS /classify HTTP/1.1" 200 -
+2026-02-27 07:47:24,117 [INFO] werkzeug: 127.0.0.1 - - [27/Feb/2026 07:47:24] "POST /classify HTTP/1.1" 200 -
